@@ -1,0 +1,82 @@
+# Las Vegas A-list shows — Feb 4, 2027
+
+Queried: 2026-12-05 (UTC). Focus: Sphere / Dolby Live / Colosseum / BleauLive / major Strip theatres.
+
+## In-window (Thu Feb 4)
+
+### Confirmed A-list / major headliners
+
+| Date | Artist | Show | Venue | Time (PT) | Notes |
+|------|--------|------|-------|-----------|-------|
+| Thu Feb 4 | **Metallica** | Life Burns Faster | Sphere | 8:30 PM | Part of 24-show Sphere residency (capped). Paired weekend night: **Sat Feb 6**. Next after that: Feb 18, 20, 25, 27. |
+
+### Other major venues on Feb 4
+
+**No confirmed A-list concert headliners** at Dolby Live, Colosseum, or BleauLive on Feb 4.
+
+- **Styx @ Venetian Theatre**: residency is Jan 29–30 & **Feb 3, 5, 6** — **not Feb 4**.
+- **Dolby Live**: next Mary J. Blige block starts **Feb 12** (status conflict — see Nearby).
+- **BleauLive**: Marc Anthony *Vegas… My Way!* starts **Feb 12**.
+- **Colosseum / Caesars**: no music A-list that night. Absinthe runs in the Spiegeltent (Roman Plaza / Green Fairy Garden) — variety/circus, not a concert headliner (~7:00 PM & 9:00 PM listings). Cyndi Lauper Colosseum return starts **Feb 19**.
+- **Sphere daytime**: some aggregators / Vegas.com list *The Wizard of Oz* immersive film — not a concert; evening Metallica takes the Sphere concert slot.
+
+### Same-day non-A-list (Feb 4 context)
+
+| Date | Artist | Venue | Time (PT) |
+|------|--------|-------|-----------|
+| Thu Feb 4 | Shin Lim (magic residency; not music A-list) | Palazzo Theatre | ~7:00–7:30 PM |
+| Thu Feb 4 | Mat Franco (magic) | Mat Franco Theater / The Linq | ~7:00 PM |
+| Thu Feb 4 | Magic Mike Live | Magic Mike Theater / SAHARA | ~7:30 PM |
+| Thu Feb 4 | Absinthe (variety/circus) | Spiegeltent @ Caesars | ~7:00 PM & 9:00 PM |
+
+## Ticket snapshot (Metallica Feb 4)
+
+- Primary/general inventory: **sold out** on metallica.com (General Tickets sold out; Fan Club presale ended; **Royal Flush** sold out). Enhanced Experiences and Vibee travel packages may remain — verify live.
+- Live Nation / Ticketmaster for Feb 4 list a *Life Burns Faster* event page alongside **Suite Reservation** and the **2-day package (Feb 4 + Feb 6, cannot split)**; regular single-night primary buy paths remain sparse vs suite/2-day options.
+- Secondary get-in recently cited ~**$408–$603+** before/with fees depending on marketplace (SeatData ~$408 before fees · **−7.6%** week-over-week · median ~$636; Event Spy all-in ~$475 current · ~$465 7-day low; TickPick ~$480+; RateYourSeats / TicketsData Vivid ~$483; Gametime / Event Spy floor ~$475–$504; ScoreBig ~$522; Eventworld StubHub track ~$447; TicketsData other floors ~$471–$603). 2-day resale packages from ~$725+ (SeatData event tracker · **+3.2%** WoW · median ~$1,078) / Event Spy ~$844 (at 7-day low) / TickPick tour list ~$825+ / TicketsData floors — Vivid ~$483 / Gametime ~$475 / SeatGeek ~$880 / StubHub ~$880+ (Vivid/Gametime floors on 2-day pages often track single-night inventory; named 2-day packages more typically ~$840–$880+). Fees and inventory move quickly.
+
+## Nearby A-list (just outside Feb 4)
+
+| Dates | Artist | Venue | Time (PT) | Notes |
+|-------|--------|-------|-----------|-------|
+| Fri Feb 5 & Sat Feb 6 | **Styx** — Live in Las Vegas | Venetian Theatre | 8:30 PM | Also Jan 29–30 & Feb 3. |
+| Sat Feb 6 | **Metallica** — Life Burns Faster | Sphere | 8:30 PM | Second night of the Feb 4–6 pair. |
+| Feb 11–13 | John Fogerty — Live in Las Vegas | PH Live (Planet Hollywood) | 8:00 PM | Outside window. |
+| Feb 12, 13, 17, 19, 20 | **Mary J. Blige** — My Life, My Story | Dolby Live (Park MGM) | ~8:00 PM | Park MGM / Live Nation / Vegas.com / Ticketmaster / Billboard still list as final residency block (Feb dates were the reschedule target from Aug/Sep 2026); **JamBase marks dates POSTPONED** — strong conflict; re-verify before travel. |
+| Feb 12, 13, 17, 19, 20 | **Marc Anthony** — Vegas… My Way! | BleauLive (Fontainebleau) | ~9:00 PM | Official Fontainebleau / artist site 2027 block. |
+| Feb 10, 12, 13 | Collective Soul (+ Edwin McCain) | Venetian Theatre | 8:30 PM | Big Game Weekend run. |
+| Feb 18–20 & 25–27 | Barry Manilow | Westgate International Theater | ~7–8 PM | Outside window. |
+| Feb 18, 20, 25, 27 | Metallica | Sphere | 8:30 PM | Next Sphere nights after Feb 6. |
+| Feb 19, 20, 24, 26, 27 | Cyndi Lauper | Colosseum at Caesars | 8:00 PM | Outside window. |
+| Feb 19–21, 24, 26–27 (& Mar 3, 5–6) | Chicago | Venetian Theatre | 8:00 PM | Outside window; tenth-year Venetian residency. |
+| Feb 26–27 | The Doobie Brothers | BleauLive (Fontainebleau) | — | Outside window; nine-show 2027 debut residency. |
+
+## Not on Feb 4
+
+- Adele / Usher / Bruno Mars / Lady Gaga: no Feb 4, 2027 Strip residency dates found.
+- Def Leppard Colosseum residency: **2026**, not 2027.
+- Backstreet Boys Sphere: ends **2027-01-02**.
+- Polyphia @ House of Blues / Blood, Sweat & Tears @ Westgate: listed for **Feb 6**, not Feb 4.
+
+## Sources (sampled)
+
+- [Metallica.com — Feb 4 Sphere event](https://www.metallica.com/tour/2027-02-04-las-vegas-nevada.html)
+- [Live Nation — Metallica Life Burns Faster (Feb 4)](https://www.livenation.com/event/1A9Zko-Gke0ycT0/metallica-life-burns-faster)
+- [Live Nation — Metallica 2-day (Feb 4 & 6)](https://www.livenation.com/event/1A9Zko-GkeJ2C5C/metallica-2-day-ticket-2-4-27-2-6-27-cannot-split-by-day)
+- [Venetian — Styx return Jan 29 – Feb 6, 2027](https://www.venetianlasvegas.com/media/news-releases/2026/09-14-styx-announce-return-to-the-venetian-resort.html)
+- [Park MGM — Mary J. Blige residency](https://parkmgm.mgmresorts.com/en/entertainment/mary-j-blige.html)
+- [JamBase — Mary J. Blige Feb 12 POSTPONED](https://www.jambase.com/show/mary-j-blige-dolby-live-at-park-mgm-20270212)
+- [Vegas.com — February 2027 shows](https://www.vegas.com/shows/february/)
+- [Las Vegas Wonders — Best Feb 2027 events](https://lasvegaswonders.com/best-las-vegas-events-shows-in-february/)
+- [SeatData — Metallica Sphere Feb 4](https://seatdata.io/events/metallica-las-vegas-feb-04-2027/1270173/)
+- [SeatData — Metallica 2-day Feb 4–6](https://seatdata.io/events/metallica-las-vegas-feb-04-2027/1270187/)
+- [TicketsData — Metallica Sphere Feb 4 cross-platform](https://ticketsdata.com/arbitrage/metallica-las-vegas-tickets-2-4-2027)
+- [TicketsData — Metallica 2-day Feb 4–6](https://ticketsdata.com/arbitrage/metallica-2-day-pass-february-4-6-2027-las-vegas-tickets-2-4-2027)
+- [Event Spy — Metallica Feb 4](https://www.event-spy.com/event/metallica-las-vegas-feb-04-2027/325875)
+- [Event Spy — Metallica 2-day Feb 4–6](https://www.event-spy.com/event/metallica-las-vegas-feb-04-2027/325876)
+- [TickPick — Metallica tour](https://www.tickpick.com/concerts/metallica-tickets/)
+- [RateYourSeats — Metallica Sphere Feb 4](https://www.rateyourseats.com/tickets/events/metallica-tickets-las-vegas-the-sphere-february-4-2027-6754180)
+- [ScoreBig — Metallica Sphere Feb 4](https://www.scorebig.com/events/metallica-sphere-las-vegas-nv-thu-feb-4-7785086)
+- [EventGuide — Las Vegas daily calendar Feb 4, 2027](https://eventguide.com/lasvegas/days/2027/02/04.htm)
+
+*Schedules and ticket status change; confirm on official venue / artist sites before buying.*
